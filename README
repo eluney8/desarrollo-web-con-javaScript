@@ -1,0 +1,24 @@
+# Cuestionario #
+## Preguntas con las respuestas: ##
+### ¿Qué diferencia hay entre let y const?. ###
+### Con let podemos reasignar una variable y con conts no. ###
+### ¿Qué tipo de dato representa true o false?. ###
+### Representa datos de tipo boolean. ###
+### ¿Qué significa que una variable tenga scope de bloque?. ### 
+### Significa que solo existe dentro del bloque donde fue declarada. ###
+### ¿Para qué sirve un if?. ###
+### Para ejecutar algo solo si se cumple la condicion. ###
+### ¿Cuándo conviene usar un for?. ###
+### Cuando sabemos cuantas veces vamos a repetir la instruccion. ###
+### ¿Qué puede ocurrir si un while nunca cambia su condición?. ###
+### Puede producir un bucle infinito. ###
+### ¿Para qué sirve console.log()?. ###
+### Sirve para mostrar ango en la consola o pantalla. ###
+### ¿Qué diferencia hay entre == y ===?. ###
+### == compara valores y === compara valor y tipo. ###
+### ¿Qué ventaja tienen las funciones flecha sobre las declarativas?. ###
+### Si sintaxis es mas corta. ###
+### ¿Para qué sirve la desestructuración?. ###
+### Para que podamos extraer valores de objetos o arreglos mas rapido. ###
+### ¿Qué hace el método push() en un arreglo?. ###
+### Agrega un elemento o varios al fianl de un arreglo. ###
